@@ -1,0 +1,4 @@
+---------kese kaha se kon si fole or kon sa page add kya haibo sari information yaha hai---------
+
+1. isme ham font add karne ke liye font awesome name ki website hai usse bhi kar sakte hai lekin cdnjs name ki ek website hai jaha library hai baha se apn isko nikal kar apne html me title ke niche addkar sakte hai .
+2.
